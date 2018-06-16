@@ -2,22 +2,23 @@
 
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/spring-cloud-starters.png)
 
-Spring Cloud Starters
+* Spring Cloud Starters
 
 &nbsp;&nbsp;&nbsp;Pivotal
 
 Spring Boot式的启动项目，为Spring Cloud提供开箱即用的依赖管理<br>
 
+
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/netflix-eureka.jpg)
 
-Eureka
+* Eureka
 
  &nbsp;&nbsp;&nbsp;Netflix
 
 云端服务发现，一个基于 REST 的服务，用于定位服务，以实现云端中间层服务发现和故障转移。<br>
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/netflix-ribbon.png)
 
-Ribbon
+* Ribbon
 
  &nbsp;&nbsp;&nbsp;Netflix
 
@@ -25,7 +26,7 @@ Ribbon
 
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/netflix-feign.png)
 
-Feign
+* Feign
 
  &nbsp;&nbsp;&nbsp;OpenFeign
 
@@ -33,7 +34,7 @@ Feign是一种声明式、模板化的HTTP客户端。<br>
 
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/netflix-hystrix.png)
 
-Hystrix
+* Hystrix
 
  &nbsp;&nbsp;&nbsp;Netflix
 
@@ -41,7 +42,7 @@ Hystrix
 
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/netflix-zuul.png)
 
-Zuul
+* Zuul
 
  &nbsp;&nbsp;&nbsp;Netflix
 
@@ -49,7 +50,7 @@ Zuul 是在云平台上提供动态路由,监控,弹性,安全等边缘服务的
 
 ![](https://github.com/wang125631/microservicecloud/blob/master/microservicecloud-api/src/test/resources/springcloud/spring-cloud-config.png)
 
-Spring Cloud Config
+* Spring Cloud Config
 
  &nbsp;&nbsp;&nbsp;Spring 
 
